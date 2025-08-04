@@ -241,7 +241,7 @@
 }
 
 /* Responsive design for screens 416px or smaller */
-@media (max-width: 416px) {
+@media (max-width: 500px) {
   .carousell_imgsSobres img {
     max-width: 100% !important;
     width: 100%;
