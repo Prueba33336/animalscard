@@ -1,0 +1,66 @@
+.collectibles__path {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -80px auto;
+    width: 180px;
+}
+
+.border-effect {
+    position: relative;
+    display: inline-block;
+    padding: 5px; /* Espacio para que se vea el borde */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.border-effect::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(270deg, #1e90ff, #ff69b4, #00ff7f, #1e90ff);
+    background-size: 600% 600%;
+    z-index: 1;
+    filter: blur(3px);
+    animation: animate-border 6s linear infinite;
+}
+
+.border-effect img {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    border-radius: 4px;
+}
+
+@keyframes hue-rotate {
+  0% {
+    filter: drop-shadow(0 0 5px #1e90ff)
+            drop-shadow(0 0 4px #ff69b4)
+            drop-shadow(0 0 3px #00ff7f)
+            hue-rotate(0deg);
+  }
+  100% {
+    filter: drop-shadow(0 0 3px #1e90ff)
+            drop-shadow(0 0 4px #ff69b4)
+            drop-shadow(0 0 5px #00ff7f)
+            hue-rotate(360deg);
+  }
+}
+
+.glow-border {
+  width: 100%;
+  height: auto;
+  animation: hue-rotate 6s linear infinite;
+}
+
+
+.collectibles__cont{
+        position: relative;
+   
+   
+}

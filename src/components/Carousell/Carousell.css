@@ -1,0 +1,269 @@
+.carousell_content {
+  margin: 80px auto;
+  width: 100%;
+  position: relative; /* Necesario para los pseudo-elementos */
+  display: flex;
+  flex-direction: column;
+}
+
+.carousell_content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("https://i.imgur.com/ALVUqTz.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.1; /* Define el nivel de opacidad */
+  z-index: -1; /* Asegura que el fondo esté detrás del contenido */
+}
+
+.carrousell_contentSobres {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.carrousell_contentSobres2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+  padding: 20px;
+}
+
+.carousell_text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 600px;
+}
+
+.carousell_text h1 {
+  font-size: 2.5rem;
+  max-width: 600px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.815);
+  background: linear-gradient(45deg, #1e90ff, #ff69b4, #00ff7f, #1e90ff);
+  margin-bottom: 20px;
+  background-size: 200% 100%;
+  background-clip: text;
+  color: rgba(255, 255, 255, 0.788);
+  animation: holographic 3s linear infinite;
+}
+
+.carousell_text p {
+  color: gainsboro;
+  font-size: 1.5rem;
+  max-width: 300px;
+}
+
+.carousell_button_container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.carousell_text button {
+  background-color: rgb(34, 6, 34);
+  border: none;
+  box-shadow: 1px 3px 4px black;
+  margin-top: 30px;
+  padding: 15px;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.carousell_imgsSobres img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+}
+
+.carousell_video {
+  max-width: 800px;
+  width: 800px;
+  height: 500px;
+  background-color: rgba(128, 128, 128, 0.733);
+}
+
+.carousell_video video {
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes holographic {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+/* Responsive design for screens 1320px or smaller */
+@media (max-width: 1320px) {
+  .carrousell_contentSobres,
+  .carrousell_contentSobres2 {
+    text-align: center;
+  }
+
+  .carousell_text {
+    align-items: center;
+    max-width: 90%;
+  }
+
+  .carousell_text h1 {
+    font-size: 2.2rem;
+    max-width: 500px;
+  }
+
+  .carousell_text p {
+    font-size: 1.3rem;
+    max-width: 80%;
+  }
+
+  .carousell_imgsSobres img {
+    max-width: 500px;
+  }
+
+  .carousell_video {
+    max-width: 600px;
+    width: 100%;
+  }
+
+  .carrousell_contentSobres2 {
+    flex-direction: column; /* Stack vertically, not reversed */
+  }
+}
+
+/* Responsive design for screens 900px or smaller */
+@media (max-width: 900px) {
+  .carousell_content {
+    margin: 40px auto;
+  }
+
+  .carousell_text h1 {
+    font-size: 1.8rem;
+    max-width: 400px;
+  }
+
+  .carousell_text p {
+    font-size: 1.1rem;
+    max-width: 90%;
+  }
+
+  .carousell_imgsSobres img {
+    max-width: 600px;
+  }
+
+  .carousell_video {
+    max-width: 500px;
+    width: 100%;
+  }
+
+  .carousell_text button {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Responsive design for screens 600px or smaller */
+@media (max-width: 600px) {
+  .carousell_text h1 {
+    font-size: 1.5rem;
+    max-width: 300px;
+  }
+
+  .carousell_text p {
+    font-size: 1rem;
+    max-width: 100%;
+  }
+
+  .carousell_imgsSobres img {
+    max-width: 300px;
+  }
+
+  .carousell_video {
+    max-width: 90%;
+    width: 100%;
+  }
+
+  .carousell_text button {
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+
+  .carrousell_contentSobres {
+    margin-top: 100px;
+  }
+}
+
+/* Responsive design for screens 500px or smaller */
+@media (max-width: 500px) {
+  .carousell_content {
+    margin: 20px auto;
+  }
+
+  .carousell_text h1 {
+    font-size: 1.2rem;
+    max-width: 250px;
+  }
+
+  .carousell_text p {
+    font-size: 0.9rem;
+  }
+
+  .carousell_imgsSobres img {
+    max-width: 250px;
+  }
+
+  .carousell_video {
+    max-width: 100%;
+    width: 100%;
+    height: 200px;
+  }
+
+  .carousell_button_container img {
+    width: 40px;
+  }
+
+  .carrousell_contentSobres {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
+
+/* Responsive design for screens 416px or smaller */
+@media (max-width: 416px) {
+  .carousell_imgsSobres img {
+    max-width: 100% !important;
+    width: 100%;
+    height: auto;
+  }
+
+  .carousell_video {
+    max-width: 100%;
+    width: 100%;
+    height: 150px;
+  }
+
+  .carousell_text h1 {
+    font-size: 1.1rem;
+    max-width: 200px;
+  }
+
+  .carousell_text p {
+    font-size: 0.8rem;
+  }
+
+  .carousell_button_container img {
+    width: 30px;
+  }
+}

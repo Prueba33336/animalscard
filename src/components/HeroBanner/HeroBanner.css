@@ -1,0 +1,141 @@
+.heroBanner__cont {
+  position: relative; /* Create a positioning context for the video */
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 60vh; /* Ensure the banner takes full viewport height */
+  overflow: hidden; /* Prevent video overflow */
+}
+
+.heroBanner__video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensure the video covers the container */
+  z-index: -1; /* Place the video behind the content */
+}
+
+.heroBanner__content {
+  position: relative;
+  z-index: 1; /* Ensure content is above the video */
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  height: 60vh;
+}
+
+.heroBanner__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align text to the left by default */
+}
+
+.heroBanner__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; /* Space between chips */
+}
+
+.heroBanner__content h1 {
+  font-size: 3rem;
+  width: 600px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.815); /* Optional: Add shadow for better readability */
+  background: linear-gradient(45deg, #1e90ff, #ff69b4, #00ff7f, #1e90ff); /* Repeated color for smooth looping */
+  margin-bottom: 20px;
+  background-size: 200% 100%; /* Increase background size for animation */
+  background-clip: text; /* Apply gradient to text */
+  color: rgba(255, 255, 255, 0.788); /* Make text transparent to show gradient */
+  animation: holographic 3s linear infinite; /* Apply animation */
+}
+
+.button-buy {
+  margin-top: 30px;
+  align-items: center;
+  text-align: center;
+}
+
+.button-buy button {
+  background-color: white;
+  padding: 10px;
+  border-radius: 5px;
+  color: black;
+  font-weight: bold;
+}
+
+@keyframes holographic {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%; /* Shift background for holographic effect */
+  }
+}
+
+/* Responsive design for screens 885px or smaller */
+@media (max-width: 885px) {
+  .card-container{
+    height: 400px;
+    margin-bottom: 140px;
+  }
+  .heroBanner__content {
+    display: flex;
+    flex-direction: column;
+    margin-top: 80px;
+    height: auto; /* Allow height to adjust based on content */
+  }
+
+  .heroBanner__text {
+    align-items: center; /* Center text and chips */
+    text-align: center; /* Center text content */
+  }
+
+  .heroBanner__chips {
+    justify-content: center; /* Center chips horizontally */
+  }
+
+  .heroBanner__content h1 {
+    font-size: 2.5rem; /* Slightly smaller font for better fit */
+    width: 90%; /* Adjust width to fit smaller screens */
+    max-width: 500px;
+  }
+}
+
+/* Responsive design for screens 600px or smaller */
+@media (max-width: 600px) {
+  .heroBanner__cont {
+    min-height: 50vh; /* Reduce height for smaller screens */
+  }
+
+  .heroBanner__content {
+    margin-top: 60px;
+  }
+
+  .heroBanner__content h1 {
+    font-size: 2rem; /* Further reduce font size */
+    max-width: 400px;
+  }
+
+  .heroBanner__chips {
+   
+    align-items: center;
+  }
+}
+
+/* Responsive design for screens 400px or smaller */
+@media (max-width: 400px) {
+  .heroBanner__content h1 {
+    font-size: 1.5rem; /* Even smaller font size */
+    max-width: 300px;
+  }
+
+  .heroBanner__content {
+    margin-top: 40px;
+  }
+
+  .heroBanner__video {
+    object-fit: cover; /* Ensure video remains responsive */
+  }
+}
